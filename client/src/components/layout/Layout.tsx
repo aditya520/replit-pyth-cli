@@ -8,12 +8,12 @@ interface LayoutProps {
 
 export function Layout({ children, className }: LayoutProps) {
   return (
-    <div className={cn("min-h-screen bg-background text-foreground flex flex-col font-sans", className)}>
+    <div className={cn("min-h-screen bg-background text-foreground flex flex-col font-sans transition-colors duration-300", className)}>
       <Navbar />
       <main className="flex-1 relative">
         {children}
       </main>
-      <footer className="border-t border-white/10 py-12 bg-background/50">
+      <footer className="border-t border-border py-12 bg-background/50">
         <div className="container mx-auto px-4 grid md:grid-cols-4 gap-8 text-sm text-muted-foreground">
           <div className="space-y-4">
             <div className="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center text-primary font-bold font-mono">

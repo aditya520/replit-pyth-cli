@@ -25,30 +25,32 @@ export function ConfigControls({ config, setConfig, mode, setMode }: ConfigContr
         </p>
       </div>
 
-      <div className="space-y-6 bg-card/50 border border-white/5 p-6 rounded-xl backdrop-blur-sm relative overflow-hidden">
+      <div className="space-y-6 bg-card border border-border p-6 rounded-xl shadow-sm relative overflow-hidden transition-colors duration-300">
         
         <PythTabs value={mode} onValueChange={(v) => setMode(v as "websocket" | "rest")} />
 
-        <PythSelect
-          label="Price Feed"
-          value={config.feedId}
-          onValueChange={(val) => setConfig({ ...config, feedId: val })}
-          options={FEED_IDS}
-        />
+        <div className="space-y-6 pt-4">
+            <PythSelect
+              label="Price Feed"
+              value={config.feedId}
+              onValueChange={(val) => setConfig({ ...config, feedId: val })}
+              options={FEED_IDS}
+            />
 
-        <PythSelect
-          label="Target Chain"
-          value={config.chain}
-          onValueChange={(val) => setConfig({ ...config, chain: val })}
-          options={CHAINS}
-        />
+            <PythSelect
+              label="Target Chain"
+              value={config.chain}
+              onValueChange={(val) => setConfig({ ...config, chain: val })}
+              options={CHAINS}
+            />
 
-        <PythSelect
-          label="Update Frequency"
-          value={config.rate}
-          onValueChange={(val) => setConfig({ ...config, rate: val })}
-          options={RATES}
-        />
+            <PythSelect
+              label="Update Frequency"
+              value={config.rate}
+              onValueChange={(val) => setConfig({ ...config, rate: val })}
+              options={RATES}
+            />
+        </div>
       </div>
     </div>
   );

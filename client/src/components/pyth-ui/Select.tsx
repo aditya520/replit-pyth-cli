@@ -21,15 +21,15 @@ export function PythSelect({ label, value, onValueChange, options, className }: 
     <div className={cn("space-y-2", className)}>
       <label className="text-sm font-medium text-foreground/80">{label}</label>
       <Select value={value} onValueChange={onValueChange}>
-        <SelectTrigger className="w-full bg-background/50 border-white/10 hover:bg-white/5 hover:text-white hover:border-primary/30 transition-colors h-11">
+        <SelectTrigger className="w-full bg-background border-input hover:bg-muted/50 hover:border-primary/30 transition-colors h-11">
           <SelectValue placeholder="Select option" />
         </SelectTrigger>
-        <SelectContent className="bg-card border-white/10 text-foreground">
+        <SelectContent className="bg-popover border-border text-popover-foreground">
           {options.map((option) => (
             <SelectItem
               key={option.id}
               value={option.id}
-              className="cursor-pointer focus:bg-primary/20 focus:text-primary py-3"
+              className="cursor-pointer focus:bg-primary/10 focus:text-primary py-3"
             >
               {option.name}
             </SelectItem>
