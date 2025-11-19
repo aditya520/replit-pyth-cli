@@ -1,4 +1,4 @@
-import { Configurator } from "./Configurator";
+import { Configurator } from "@/components/sections/configurator";
 import heroBg from "@assets/generated_images/Dark_abstract_data_flow_background_cc6b7ca5.png";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
